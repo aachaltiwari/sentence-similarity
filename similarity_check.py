@@ -1,12 +1,11 @@
-from sentence_transformers import SentenceTransformer, util
-import nltk
-nltk.download('punkt')
-from nltk.tokenize import sent_tokenize
-from typing import List, Tuple
+# Download Punkt tokenizer for sentence splitting (first time use)
+# import nltk
+# nltk.download('punkt')
 
-# Download Punkt tokenizer for sentence splitting
-nltk.download('punkt')
+from typing import List, Tuple
 from nltk.tokenize import sent_tokenize
+from sentence_transformers import SentenceTransformer, util
+
 
 def compare_documents(doc1: str, doc2: str, threshold: float) -> List[Tuple[str, str, float]]:
     # Load pre-trained sentence transformer model
